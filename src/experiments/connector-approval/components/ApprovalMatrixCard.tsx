@@ -99,7 +99,14 @@ const ApprovalMatrixCard = ( {
 													__nextHasNoMarginBottom
 													checked={ approved }
 													disabled={ isSaving }
-													label={ sprintf( /* translators: 1: caller name, 2: connector name */ __( 'Allow %1$s to use %2$s', 'ai' ), caller.name, connector.name ) }
+													label={ sprintf(
+														/* translators: 1: caller name, 2: connector name */ __(
+															'Allow %1$s to use %2$s',
+															'ai'
+														),
+														caller.name,
+														connector.name
+													) }
 													onChange={ (
 														value: boolean
 													) =>
